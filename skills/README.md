@@ -12,5 +12,6 @@ Portable skill docs I used with my previous assistant. Each folder has a `SKILL.
 | [`i-have-adhd`](i-have-adhd/SKILL.md) | ADHD-friendly output shape: action first, numbered steps, no filler (MIT, from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)). |
 | [`utn-aula`](utn-aula/SKILL.md) | Any UTN task: one-command utn-mcp setup to read the aula virtual and Sysacad from a fresh sandbox. |
 | [`utn-aula-to-github-pr`](utn-aula-to-github-pr/SKILL.md) | Publishing a TP or course file from the aula to a GitHub repo: byte-identical download, sha256 verification, PR description carries the evidence. |
+| [`tp-creator`](tp-creator/SKILL.md) | Solving a university TP for any subject: statement order, cátedra method, units, one verified LaTeX PDF. |
 
 See also [`../LANDING_DISENO.md`](../LANDING_DISENO.md) and [`../DATA_VIDEO_GUIDELINES.md`](../DATA_VIDEO_GUIDELINES.md).

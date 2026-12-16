@@ -1,0 +1,152 @@
+diff --git a/src/indexer/index.ts b/src/indexer/index.ts
+index 6df53cc..0ce440c 100644
+--- a/src/indexer/index.ts
++++ b/src/indexer/index.ts
+@@ -10,7 +10,11 @@ import { languageFor } from "./languages.js";
+ const MAX_FILE_BYTES = 400_000;
+ 
+ export function isTestPath(p: string) {
+-  return /(^|\/)(tests?|__tests__|spec)\//.test(p) || /(^|\/)test_[^/]+\.py$|_test\.py$|\.(test|spec)\.[cm]?[jt]sx?$/.test(p);
++  return (
++    /(^|\/)(tests?|__tests__|spec)\//.test(p) ||
++    /(^|\/)test_[^/]+\.py$|_test\.py$|\.(test|spec)\.[cm]?[jt]sx?$/.test(p) ||
++    /(^|\/)tests?\.rs$|_tests?\.rs$/.test(p)
++  );
+ }
+ 
+ /** Examples, docs, scripts, benchmarks: indexed, but never seeds for a code task. */
+diff --git a/src/indexer/languages.ts b/src/indexer/languages.ts
+index 668503d..6f540cd 100644
+--- a/src/indexer/languages.ts
++++ b/src/indexer/languages.ts
+@@ -45,6 +45,17 @@ function resolveRelativeJs(from: string, spec: string, files: Set<string>) {
+   return [];
+ }
+ 
++function resolveGo(_from: string, spec: string, files: Set<string>) {
++  // A Go import names a package directory, not a file: return the files of the best matching dir.
++  const parts = spec.split("/");
++  for (let i = 0; i < parts.length; i++) {
++    const suffix = parts.slice(i).join("/");
++    const hits = [...files].filter((f) => f.startsWith(suffix + "/") || f.includes("/" + suffix + "/"));
++    if (hits.length) return hits.slice(0, 40);
++  }
++  return [];
++}
++
+ function resolvePython(from: string, spec: string, files: Set<string>) {
+   const m = /^(\.*)(.*)$/.exec(spec)!;
+   const dots = m[1].length;
+@@ -63,3 +74,5 @@ registerLanguage({ id: "typescript", extensions: [".ts", ".mts", ".cts"], parse:
+ registerLanguage({ id: "tsx", extensions: [".tsx"], parse: (f, s) => parseTreeSitter("tsx", s), resolveImport: resolveRelativeJs });
+ registerLanguage({ id: "javascript", extensions: [".js", ".mjs", ".cjs", ".jsx"], parse: (f, s) => parseTreeSitter("javascript", s), resolveImport: resolveRelativeJs });
+ registerLanguage({ id: "python", extensions: [".py"], parse: (f, s) => parseTreeSitter("python", s), resolveImport: resolvePython });
++registerLanguage({ id: "go", extensions: [".go"], parse: (f, s) => parseTreeSitter("go", s), resolveImport: resolveGo });
++registerLanguage({ id: "rust", extensions: [".rs"], parse: (f, s) => parseTreeSitter("rust", s), resolveImport: resolveGo });
+diff --git a/src/indexer/parse.ts b/src/indexer/parse.ts
+index b414e4a..e808af0 100644
+--- a/src/indexer/parse.ts
++++ b/src/indexer/parse.ts
+@@ -4,7 +4,7 @@ import path from "node:path";
+ 
+ type SyntaxNode = Parser.SyntaxNode;
+ 
+-export type Lang = "typescript" | "tsx" | "javascript" | "python";
++export type Lang = "typescript" | "tsx" | "javascript" | "python" | "go" | "rust";
+ 
+ export interface ParsedSymbol {
+   name: string;
+@@ -95,7 +95,7 @@ function docFor(node: SyntaxNode, lang: Lang): string {
+   }
+   let prev = node.previousNamedSibling;
+   if (node.parent?.type === "export_statement") prev = node.parent.previousNamedSibling;
+-  if (prev?.type === "comment" && prev.endPosition.row >= node.startPosition.row - 1 - (node.parent?.type === "export_statement" ? 0 : 0)) {
++  if ((prev?.type === "comment" || prev?.type === "line_comment") && prev.endPosition.row >= node.startPosition.row - 1 - (node.parent?.type === "export_statement" ? 0 : 0)) {
+     return clean(prev.text);
+   }
+   return "";
+@@ -117,6 +117,8 @@ function calleeName(call: SyntaxNode, lang: Lang): string | undefined {
+   if (fn.type === "identifier") return fn.text;
+   if (fn.type === "member_expression") return fn.childForFieldName("property")?.text;
+   if (fn.type === "attribute") return fn.childForFieldName("attribute")?.text;
++  if (fn.type === "selector_expression") return fn.childForFieldName("field")?.text;
++  if (fn.type === "field_expression") return fn.childForFieldName("field")?.text;
+   return;
+ }
+ 
+@@ -128,6 +130,13 @@ export async function parseTreeSitter(lang: Lang, source: string): Promise<Parse
+   const imports: string[] = [];
+ 
+   const visit = (node: SyntaxNode, owner: ParsedSymbol | undefined, cls: string | undefined) => {
++    // Rust: never index test code (`#[cfg(test)]` modules, `#[test]` functions) as a code seed.
++    if (lang === "rust") {
++      const prev = node.previousNamedSibling;
++      const attr = prev?.type === "attribute_item" ? prev.text : "";
++      if (node.type === "mod_item" && /cfg\s*\(\s*test/.test(attr)) return;
++      if ((node.type === "function_item" || node.type === "impl_item") && /#\[\s*(tokio::)?test/.test(attr)) return;
++    }
+     let sym: ParsedSymbol | undefined;
+     const def = symbolFor(node, lang, cls);
+     if (def) {
+@@ -167,6 +176,14 @@ export async function parseTreeSitter(lang: Lang, source: string): Promise<Parse
+       const src = node.childForFieldName("source");
+       if (src) imports.push(src.text.slice(1, -1));
+     }
++    if (lang === "rust" && node.type === "use_declaration") {
++      const a = node.childForFieldName("argument");
++      if (a) imports.push(a.text.replace(/[{};]/g, "").split(",")[0].trim());
++    }
++    if (lang === "go" && node.type === "import_spec") {
++      const p = node.childForFieldName("path");
++      if (p) imports.push(p.text.replace(/^["`]|["`]$/g, ""));
++    }
+     if (lang === "python" && node.type === "import_statement") {
+       for (const n of node.namedChildren) imports.push((n.type === "aliased_import" ? n.namedChildren[0] : n).text);
+     }
+@@ -192,6 +209,46 @@ function symbolFor(node: SyntaxNode, lang: Lang, cls: string | undefined): Pick<
+     return { name, qualname: isMethod ? `${cls}.${name}` : name, kind: isMethod ? ("method" as const) : kind };
+   };
+ 
++  if (lang === "rust") {
++    if (node.type === "function_item") {
++      const name = node.childForFieldName("name")?.text;
++      if (!name) return;
++      return { name, qualname: cls ? `${cls}.${name}` : name, kind: cls ? ("method" as const) : ("function" as const) };
++    }
++    if (node.type === "impl_item") {
++      const t = node.childForFieldName("type")?.text;
++      if (!t) return;
++      return { name: t, qualname: t, kind: "class" as const };
++    }
++    if (node.type === "struct_item" || node.type === "enum_item" || node.type === "union_item") {
++      const name = node.childForFieldName("name")?.text;
++      if (!name) return;
++      return { name, qualname: name, kind: "class" as const };
++    }
++    if (node.type === "trait_item") {
++      const name = node.childForFieldName("name")?.text;
++      if (!name) return;
++      return { name, qualname: name, kind: "interface" as const };
++    }
++    return;
++  }
++  if (lang === "go") {
++    if (node.type === "function_declaration") return named("function");
++    if (node.type === "method_declaration") {
++      const name = node.childForFieldName("name")?.text;
++      const recv = node.childForFieldName("receiver")?.text ?? "";
++      const r = /\)\s*\*?(\w+)/.exec(recv);
++      if (!name) return;
++      return { name, qualname: r ? `${r[1]}.${name}` : name, kind: "method" as const };
++    }
++    if (node.type === "type_spec") {
++      const name = node.childForFieldName("name")?.text;
++      const t = node.childForFieldName("type")?.type;
++      if (!name) return;
++      return { name, qualname: name, kind: t === "interface_type" ? ("interface" as const) : ("class" as const) };
++    }
++    return;
++  }
+   if (lang === "python") {
+     if (node.type === "function_definition") return named("function");
+     if (node.type === "class_definition") return named("class");

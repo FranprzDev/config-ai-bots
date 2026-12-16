@@ -1,5 +1,7 @@
 # Changelog
 
+## 2026-12-16 — skill engram
+- `skills/engram/`: la herramienta engram se muda acá (wrapper e instalador de [Engram](https://github.com/ManojRakshu/engram), MIT, con adapters de Go y Rust): `install.sh`, `SKILL.md`, `README.md`, `bin/engram` y `patches/0001-go-rust-adapters.patch`. `install.sh` ahora saltea el parche ya aplicado (correrlo dos veces duplicaba `resolveGo` y rompía el CLI) y falla en voz alta si no puede aplicarlo; el `SKILL.md` lista los cuatro archivos que hay que bajar. Fila nueva en `skills/README.md`.
 ## 2026-12-16 — checklist de PRs
 - Nuevo `PR_CHECKLIST.md`: los 16 chequeos antes de abrir o actualizar un PR (rama base segun el `CONTRIBUTING`, duplicados en PRs abiertos y mergeados, `author_association`, politica de IA del repo, test que falla sin el fix, un test por comportamiento, sin tests de relleno, diff chico, correcciones del maintainer al pie de la letra, mergeable, privacidad). Fila nueva en `README.md`.
 

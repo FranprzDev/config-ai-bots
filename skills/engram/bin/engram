@@ -1,0 +1,4 @@
+#!/bin/sh
+# Engram CLI from the local checkout at ~/.engram/app (embedded FalkorDB lives in ~/.engram).
+# Usage: engram pack --compact "<task>" | engram find <symbol> | engram impact <path> | engram index
+exec npx --prefix "$HOME/.engram/app" tsx "$HOME/.engram/app/src/cli.ts" "$@"

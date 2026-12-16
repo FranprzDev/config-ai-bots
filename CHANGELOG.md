@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 — checklist de PRs
+- Nuevo `PR_CHECKLIST.md`: los 16 chequeos antes de abrir o actualizar un PR (rama base segun el `CONTRIBUTING`, duplicados en PRs abiertos y mergeados, `author_association`, politica de IA del repo, test que falla sin el fix, un test por comportamiento, sin tests de relleno, diff chico, correcciones del maintainer al pie de la letra, mergeable, privacidad). Fila nueva en `README.md`.
+
 ## 2026-12-01 — skill tp-creator
 - `skills/tp-creator/`: nueva skill reutilizable para armar un TP de cualquier materia como un solo PDF en LaTeX: orden del enunciado, método de la cátedra, unidades y símbolos, verificación visual y checklist de cobertura. Fila nueva en `skills/README.md`.
 

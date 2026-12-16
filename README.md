@@ -17,6 +17,7 @@ Mi forma de trabajar con asistentes de IA, solo en Markdown, para llevarla a cua
 | [`AUTOMATIONS.md`](AUTOMATIONS.md) | Scheduled jobs to recreate in any assistant: job search 5×/day, interview alerts, ambassador programs, contest news, daily repo update, YouTube Shorts. |
 | [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md) | Git & GitHub workflow: everything through pull requests, branch naming, commit convention, PR content and review comments, Git Flow, rebase, checks, safety. |
 | [`CODE_REVIEW_LESSONS.md`](CODE_REVIEW_LESSONS.md) | Code conventions distilled from my own PR reviews: enums for finite domains, no `any`, async/await, one concern per PR, clean merge status. |
+| [`PR_CHECKLIST.md`](PR_CHECKLIST.md) | The 16 checks before opening or updating a pull request: base branch, duplicates, AI policy, failing test, small diff, mergeable, privacy. |
 | [`INSIGHTS.md`](INSIGHTS.md) | Lessons learned working together, e.g. keep one xlsx tracker of every job application and check it before applying. |
 | [`DATA_VIDEO_GUIDELINES.md`](DATA_VIDEO_GUIDELINES.md) | General guide for data-story videos: story in a config file, numbers computed with asserts, readability rules, legends and credits, audio, rendering and performance, QA. |
 | [`LANDING_DISENO.md`](LANDING_DISENO.md) | Base de diseño para landings que convierten (estrategia + sistema visual), adaptada del skill MIT de Elaya Design (original en `vendor/`). |

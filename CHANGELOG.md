@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-25 — sync de perfil, reglas y proyectos
+- `PERFIL.md`: AI Product / Software Engineer, inglés B1 (ya no "fluido"), links públicos (X, Dev.to, CVs, Discord), stack actual, RepuestoShop, paper aceptado en CoNaIISI 2026, 118 PRs mergeados, aviso de 1 semana, reubicación a Europa. Pretensión salarial sigue en privado.
+- `REGLAS.md` y `SYSTEM_PROMPT.md`: B1, aviso de 1 semana, NDAs, DM en X, postulaciones desde posts, cloud agent, audios, programas internacionales, uso del bot. El cliente del estudio contable sigue sin nombre.
+- `PROYECTOS.md`: estado al 25/12/2026, GeoArg (antes GeoTucumán), talent-mcp, ohp-programming-lab, benchmark de fechas, track record OSS y Patch Rewards.
+- `HANDOFF.md`, `FLUJOS.md`, `AUTOMATIONS.md`, `GIT_WORKFLOW.md`, `CODE_REVIEW_LESSONS.md`, `README.md`: alineados.
+- Skills nuevas: `direct-applications-from-posts` y `code-changes-via-cloud-agent`. `tailored-cv-apply` y `franprzdev-code-conventions` actualizados.
+
 ## 2026-12-16 — skill engram
 - `skills/engram/`: la herramienta engram se muda acá (wrapper e instalador de [Engram](https://github.com/ManojRakshu/engram), MIT, con adapters de Go y Rust): `install.sh`, `SKILL.md`, `README.md`, `bin/engram` y `patches/0001-go-rust-adapters.patch`. `install.sh` ahora saltea el parche ya aplicado (correrlo dos veces duplicaba `resolveGo` y rompía el CLI) y falla en voz alta si no puede aplicarlo; el `SKILL.md` lista los cuatro archivos que hay que bajar. Fila nueva en `skills/README.md`.
 ## 2026-12-16 — checklist de PRs

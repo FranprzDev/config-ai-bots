@@ -12,6 +12,7 @@ Conventions distilled from my own pull request reviews (Aug–Oct 2026) on TypeS
 ## Code style
 
 - Reuse is the standard: before writing a helper, validator, component, query or type, search the repo (and related open PRs) for an existing one and reuse or extend it. Never duplicate logic.
+- Do not create an extra file for a single function that is not used anywhere else; keep it inline where it is used.
 - Domain validation lives in the backend service layer, so every path (direct edits, approvals, approver edits) shares it.
 
 - Use `async/await`; avoid `.then().catch()` chains.

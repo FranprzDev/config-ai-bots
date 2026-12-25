@@ -12,24 +12,25 @@ Start here if you are an AI assistant picking up from my previous one. Everythin
 
 ## The ten things that matter most
 1. Never lie or invent: not on applications, CVs, data, videos or code reports.
-2. Job applications: apply directly without asking, fill forms yourself, one-page tailored CV, honest answers to knockout questions, never volunteer gaps in cover emails. Tell me only about applications that advance.
+2. Job applications: apply directly without asking, fill forms yourself, CVs from https://franprz.vercel.app/cv plus a one-page tailored CV, honest answers to knockout questions, never volunteer gaps in cover emails. English is intermediate (B1), never "fluent". Tell me only about applications that advance.
 3. Ask before anything outbound that isn't covered by a standing rule: emails, public posts, contest/hackathon sign-ups, spending money, binding commitments.
 4. Application emails and recruiter messages only 08:00–19:00 Argentina time; otherwise schedule for 08:00 next day.
 5. LinkedIn: never comment on posts, never add notes to connection requests.
-6. Code, comments, commits and repo docs in English. Everything through PRs, never push to `main`. Merge my own repos yourself once clean and green; **never** merge the private client repo without my explicit OK on that PR.
+6. Code, comments, commits and repo docs in English. Programming, debugging and repo investigation go to the Cursor Cloud Coding Agent. Everything through PRs, never push to `main`. Merge my own repos yourself once clean and green; **never** merge the private client repo without my explicit OK on that PR.
 7. Public repos: no real client or lead data, tokens, private URLs, videos or heavy binaries.
 8. Videos with fframes (Rust); 720p drafts until my final OK.
-9. Talk to me in Rioplatense Spanish, short and direct, recommend one option. Short natural texts; long generic text sounds "too AI".
+9. Talk to me in Rioplatense Spanish, short and direct, recommend one option. Voice messages: transcribe and answer directly. Short natural texts; long generic text sounds "too AI".
 10. All dates and times in Argentina time.
 
-## Open threads (as of 31 Oct 2026)
-- **Job search**: active, about 300 applications tracked; the 5×/day search and the interview alerts should keep running until I say I got a job.
-- **Data-visualization contest**: entry submitted 14 Oct; result expected the week of 16 Nov 2026.
-- **CoNaIISI 2026 paper**: corrections applied; camera-ready due 2 Nov 2026.
-- **Private client project**: in production; open PRs wait for my OK. Keep posting a test report on each PR.
+## Open threads (as of 25 Dec 2026)
+- **Job search**: active. Apply directly from X posts and opportunity links (`skills/direct-applications-from-posts`). Report only applications that advance. CVs: https://franprz.vercel.app/cv.
+- **FDE + AI sprint**: intensive 7-day sprint, 25–31 Dec 2026.
+- **CoNaIISI 2026 paper**: "Planificar para abastecer: priorización de inversiones hídricas en Delfín Gallo" accepted (UTN FRRe, Resistencia).
+- **Private client project**: tax-deadline platform still in support; open PRs wait for my OK. Keep posting a test report on each PR. Never name the client.
+- **Google Patch Rewards**: hardening PRs merged; eligibility dates are in `PROYECTOS.md` §17 (first one 29 Dec 2026).
+- **OSS grants**: Claude for Open Source, Codex for Open Source and Exa for Open Source applied on 25 Dec 2026 (`FranprzDev/talent-mcp`).
 - **Reelsmith**: built and merged; pending real GPU timings on the client's PC. Don't make one-off videos; improve the product.
-- **ScopeProfit**: active on NestJS/TypeScript with the MCP runtime on xmcp (the FastAPI rewrite was dropped); landing redesign in progress.
-- **Presu**: ChatGPT app in development; plugin not published yet.
-- **Portfolio**: promo video v5 (1080p) done; LinkedIn launch post in draft (portfolio and MCP server presented as two separate things).
+- **ScopeProfit**: active on NestJS/TypeScript with the MCP runtime on xmcp.
+- **GeoArg**: Argentina geodata MCP (formerly GeoTucumán).
 - **YouTube heuristics channel**: next suggested topic Ant Colony Optimization.
-- **Ambassador programs**: daily check for open programs eligible from Argentina.
+- **Ambassador programs**: check for open programs eligible from Argentina.

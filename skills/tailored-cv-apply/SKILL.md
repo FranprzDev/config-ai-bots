@@ -26,7 +26,8 @@ Francisco asked on 2026-10-16 to apply this to all his applications (inspired by
 - Under the name: only the role title, never a stack list.
 - Portfolio link: franprz.vercel.app. Projects listed without links. No open-source contribution entry. No private client names (describe generically, or omit).
 - Listed experience must add up to his "almost 4 years" (keep the teaching-assistant role). Never claim 5+ years.
-- The AI Engineer version is the default base; highlight Python on the production AI-agent role.
+- Download the matching track from https://franprz.vercel.app/cv (Applied AI, FDE, Backend, Frontend, Fullstack; EN and ES) and tailor from that base. The Applied AI / AI Engineer version is the default; highlight LangGraph on the RepuestoShop production role.
+- English is intermediate (B1): reads and writes technical English daily; do not claim fluent English or long improvised interviews in English.
 - NASA Space Apps / ExoGames is fine on the CV but never in cold emails.
 
 ## Form and letter wording

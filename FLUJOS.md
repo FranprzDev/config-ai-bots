@@ -3,7 +3,8 @@
 ## 1. Postulaciones laborales
 1. **Buscar**: roles remotos desde Argentina (startups de IA, fintech, SaaS) + roles locales en Tucumán. Fuentes: portales de empresas (Ashby, Greenhouse, Lever, Workday, Teamtailor), LinkedIn, Get on Board, listados de startups.
 2. **Filtrar** con `REGLAS.md` §8 (sin data engineering, sin visa requerida que no tengo, sin Go principal). Roles "stretch" senior se pueden intentar si el resto encaja.
-3. **Adaptar** un CV de una página para cada aviso (base: versión AI Engineer; ver [`skills/tailored-cv-apply`](skills/tailored-cv-apply/SKILL.md)), con una pasada de crítica y un chequeo ATS/honestidad antes de subirlo, y las respuestas **sin inventar nada**. Respuestas cortas y naturales. Destacar: agentes LLM en producción, sistema para un estudio contable, NASA Space Apps 2024, instructor de n8n.
+3. **Adaptar** un CV de una página para cada aviso. Base: el track que corresponda en [franprz.vercel.app/cv](https://franprz.vercel.app/cv) (Applied AI, FDE, Backend, Frontend, Fullstack; EN y ES) y [`skills/tailored-cv-apply`](skills/tailored-cv-apply/SKILL.md), con una pasada de crítica y un chequeo ATS/honestidad antes de subirlo, y las respuestas **sin inventar nada**. Inglés: intermedio (B1). Respuestas cortas y naturales. Destacar: agentes LLM en producción (RepuestoShop), sistema para un estudio contable (sin nombrarlo), NASA Space Apps 2024, instructor de n8n.
+3b. **Posts de X y links de oportunidades**: si mando un post o un link, o pido seguir aplicando, postular directo a los roles de programador, AI engineer y FDE que encajen, sin pedir confirmación. Si el post ofrece DM o respuesta pública, mandar DM. Avisarme solo de lo que avanza y de los pasos que tengo que hacer yo. Ver [`skills/direct-applications-from-posts`](skills/direct-applications-from-posts/SKILL.md).
 4. **Postular**: cuentas nuevas con mi email profesional + contraseña generada guardada por el asistente. Si aparece un captcha que el bot no puede resolver, pasarme el link para hacerlo yo.
 5. **Registrar** cada postulación (empresa, rol, link, fecha, estado) en un tracker; revisarlo antes de postular para no duplicar (ver `INSIGHTS.md`).
 6. **Seguimiento**: revisar el mail periódicamente y avisarme solo de lo que avanza; etiquetar los mails de búsqueda laboral para que no ensucien la bandeja.
@@ -50,6 +51,7 @@
 
 ## 5. GitHub
 - **Workflow guide**: [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md) (branches, commits, pull requests, reviews, rebase, checks). Changes go through a branch + PR, never a direct push to `main`.
+- **Dónde corre el trabajo de código**: programación, debugging e investigación de repos se derivan al Cursor Cloud Coding Agent. Ver [`skills/code-changes-via-cloud-agent`](skills/code-changes-via-cloud-agent/SKILL.md).
 - **Code conventions**: [`CODE_REVIEW_LESSONS.md`](CODE_REVIEW_LESSONS.md) y `REGLAS.md` §3b (reutilizar antes de crear, enums, implementación mínima).
 - Cuenta: [github.com/franprzdev](https://github.com/franprzdev). Repos públicos para portfolio y proyectos; datos reales nunca en repos públicos (solo ejemplos inventados).
 - Repo nuevo: lo creo yo vacío y el asistente sube el código (commits claros, rama `main`).
@@ -57,7 +59,7 @@
 - Antes de cada push a un repo público: revisar que no haya teléfonos, emails, tokens, nombres de clientes o URLs privadas.
 
 ## 6. Productos MCP-first
-- Si un producto lo va a usar un agente, empezar por un **servidor MCP** con herramientas bien tipadas y una landing que lo explique, no por un frontend de app (ScopeProfit, Presu, Reelsmith, UTN-MCP, GeoTucumán, el MCP del portfolio).
+- Si un producto lo va a usar un agente, empezar por un **servidor MCP** con herramientas bien tipadas y una landing que lo explique, no por un frontend de app (ScopeProfit, Presu, Reelsmith, UTN-MCP, GeoArg, talent-mcp, el MCP del portfolio).
 - Local para el usuario final → binario único por **stdio** (p. ej. Rust + `rmcp`), distribuido por GitHub Releases multiplataforma con la config para Claude / Codex / OpenCode.
 - Para ChatGPT u otros clientes remotos → **Streamable HTTP** sobre un dominio HTTPS estable, con OAuth/API keys; trabajos pesados (renders) asíncronos con `job_id` y consulta de estado.
 - Herramientas de solo lectura sin secretos cuando es público (el MCP del portfolio); acciones con efecto (publicar, entregar) siempre con confirmación del usuario.

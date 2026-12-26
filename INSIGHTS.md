@@ -71,3 +71,33 @@ Aggregate of about 300 applications tracked between late September and 31 Octobe
 **Problem:** a result presented as validated turned out to come from a mocked run.
 
 **Rule:** mocked or simulated outputs don't count as validation. If a real run isn't authorized (cost, quota, credentials), report the work as unvalidated instead of presenting a simulation as a result.
+
+## 9. Scheduled jobs can stop silently (Nov–Dec 2026)
+
+**Problem:** every scheduled job (job search, interview alerts, ambassador programs, the daily update of this repo) was paused on 7 Nov 2026 when the previous assistant's plan changed. Nothing failed loudly, so it went unnoticed for about seven weeks, and this repo fell behind.
+
+**Rule:**
+- After creating a job, confirm its first run happened, and look at its run history whenever you work on something it feeds.
+- If a job is paused, failing or past its limits, tell me right away with what stopped and what restarts it. Silence must mean "nothing new", never "not running".
+- When a job resumes after a gap, its first run covers the whole gap (for this repo: everything since the last `CHANGELOG.md` entry).
+
+## 10. Production deploys with Docker Compose (Oct 2026)
+
+**Problem:** on a client's production VPS, a restart was interrupted halfway and the difference between the Compose *service* name and the *container* name caused confusion about what a command would touch. One wrong command could have wiped the database.
+
+**Rule:**
+- Never run `docker compose down -v`, `prisma migrate reset` or reset/seed scripts in production: the database lives in a named volume, and `-v` deletes it.
+- Target the **service** name from `docker-compose.yml` (`docker compose up -d <service>`), not the container name. Recreating the app service does not touch the database volume.
+- A dependency shown as "Waiting" is Compose waiting for its healthcheck, not a failure. Check `docker ps -a` and the logs before acting.
+- If the deploy pipeline already runs migrations (e.g. `prisma migrate deploy`), do not run them by hand.
+- A new or changed environment variable (e.g. an OAuth allowed-origins list for an extra host) only applies after the service is recreated. Name the exact variable, the file and the command, and ask me to confirm it works.
+- Changing a cloud console (OAuth consent screen, scopes) on a client's account needs my OK and the confirmed project; if two projects could be the production one, stop and ask.
+
+## 11. Free trials turn into charges (Dec 2026)
+
+**Problem:** two separate premium trials of the same AI product were started from two app variants, and both would have renewed as paid subscriptions, although one plan already included the other.
+
+**Rule:**
+- When a free trial or a subscription shows up, tell me its renewal date before it bills and whether it overlaps with something I already have.
+- When I say to cancel, cancel every related trial so nothing gets charged, and confirm each cancellation.
+

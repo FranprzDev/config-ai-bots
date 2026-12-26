@@ -2,10 +2,13 @@
 
 Scheduled jobs my previous assistant ran for me, written so any assistant with scheduling, web search, a browser and access to my mailbox can recreate them. Times are Argentina time (America/Argentina/Tucuman, UTC-3). Private inputs (contact details, salary numbers, account logins, tracker locations) are given to the assistant privately, never stored here.
 
+> **Status (26 Dec 2026): every job below has been paused since 7 Nov 2026.** My previous assistant's plan changed that day and its scheduled tasks stopped, so nothing ran from then on (job search, interview alerts, ambassador programs, contest news, the daily update of this repo). If you are a new assistant, recreate them as written here. Before recreating #4, check my mailbox: the contest result was due the week of 16 Nov 2026, and the job ends once the result has arrived. For #5, the first run is a catch-up over everything since the last `CHANGELOG.md` entry, not just the last 48 h.
+
 Common rules for every job:
 - Message me **only when there is something new**, in short Rioplatense Spanish. Silence otherwise.
 - Never reply to emails or recruiters on my behalf from a scheduled run unless the job says so; offer to reply.
 - Honesty limits from `REGLAS.md` §1 and §8 always apply.
+- After creating a job, check that its runs actually happen (see `INSIGHTS.md` §9): a paused or failing schedule is silent.
 
 ## 1. Job search: 5 times a day, until I say I got a job
 - **Schedule**: 08:00, 11:00, 14:00, 16:00, 18:00. Stops (and cancels itself) when I say I found a job.

@@ -1,4 +1,4 @@
-# Proyectos actuales (actualizado al 31/10/2026)
+# Proyectos actuales (actualizado al 26/12/2026)
 
 Descriptos a nivel público; los detalles privados (clientes, leads, montos, procesos de selección) no van acá.
 
@@ -8,7 +8,7 @@ Descriptos a nivel público; los detalles privados (clientes, leads, montos, pro
 - Video de ≤ 60 s, categoría *Historia visual*, para un concurso nacional universitario de visualización con datos abiertos. Se presenta con seudónimo.
 - Tema: incendios en la Argentina. Datos: focos de calor satelitales (NASA FIRMS VIIRS), área quemada (MODIS MCD64A1), imágenes Sentinel-2, dataset oficial de causas del Ministerio de Ambiente, límites INDEC/IGN.
 - Métrica principal de área: "superficie que ardió al menos una vez, 2012–2025" (cada píxel cuenta una vez).
-- Estado: **presentado el 14/10/2026**; fallo previsto la semana del 16/11/2026.
+- Estado: **presentado el 14/10/2026**; el fallo estaba previsto para la semana del 16/11/2026 y no quedó registrado acá (revisar el mail).
 - Código: [github.com/FranprzDev/donde-arde-argentina](https://github.com/FranprzDev/donde-arde-argentina) (pipeline de datos + harness de video 100% Rust con fframes, `harness-rs/`). Sin videos ni datos pesados commiteados.
 
 ## 2. Turnero web para escribanías de Tucumán
@@ -19,7 +19,8 @@ Descriptos a nivel público; los detalles privados (clientes, leads, montos, pro
 
 ## 3. Búsqueda laboral
 - Activa. Roles de AI Engineer, AI Product Engineer, Forward Deployed Engineer, Full-Stack y Backend (remoto desde Argentina; startups de IA, fintech, SaaS; también roles IT en Tucumán y oportunidades en el exterior con sponsorship).
-- Unas 300 postulaciones registradas en el tracker al 31/10/2026, con CV a medida por aviso. Ver `PERFIL.md`, `FLUJOS.md` §1, `INSIGHTS.md` §2 y [`skills/tailored-cv-apply`](skills/tailored-cv-apply/SKILL.md).
+- Unas 300 postulaciones registradas en el tracker al 31/10/2026, con CV a medida por aviso.
+- Diciembre 2026: varios procesos abiertos (ejercicios técnicos, entrevistas en video asincrónicas, conversaciones con reclutadores). La búsqueda automática 5×/día está pausada desde el 7/11/2026 y las postulaciones de diciembre las mandé por fuera. También postulo a fellowships, microgrants para proyectos open source propios y programas de liderazgo. Ver `PERFIL.md`, `FLUJOS.md` §1, `INSIGHTS.md` §2 y [`skills/tailored-cv-apply`](skills/tailored-cv-apply/SKILL.md).
 
 ## 4. Automatizaciones freelance
 - Sistemas de automatización para pymes y estudios profesionales con n8n, agentes de IA, Supabase/Postgres e integraciones con Google Workspace y WhatsApp.
@@ -47,6 +48,7 @@ Descriptos a nivel público; los detalles privados (clientes, leads, montos, pro
 ## 9. Reelsmith (harness de videos promocionales → MCP)
 - Servidor MCP en un único binario Rust (`rmcp`, stdio) que convierte una carpeta de clips en videos promocionales verticales: lista clips, escribe el brief, renderiza preview 360p, borrador 720p y final 1080p, y hace QA (duración, −14 LUFS, true peak, frames negros). Herramienta `animate_svg` (SVG → `.mov` con alpha para intros/end cards). Encoder por hardware autodetectado (NVENC/AMF/QSV/VAAPI/VideoToolbox → x264). Subtítulos quemados apagados por defecto (exporta SRT).
 - Pensado para un cliente que hace promos de servidores de Minecraft y corre todo local en su PC con GPU. Pendiente: medir tiempos reales en esa GPU.
+- Diciembre 2026: postulado a un microgrant para proyectos open source.
 - Decisión: **no generar videos sueltos a mano**; mejorar el harness/producto. Repo: [FranprzDev/reelsmith](https://github.com/FranprzDev/reelsmith).
 
 ## 10. Canal de YouTube sobre algoritmos heurísticos

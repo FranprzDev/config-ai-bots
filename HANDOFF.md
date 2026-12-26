@@ -7,7 +7,7 @@ Start here if you are an AI assistant picking up from my previous one. Everythin
 2. [`REGLAS.md`](REGLAS.md): every standing rule, what you may do alone and what needs my OK.
 3. [`PERFIL.md`](PERFIL.md) and [`PROYECTOS.md`](PROYECTOS.md): my profile and the state of every project.
 4. [`FLUJOS.md`](FLUJOS.md) and [`AUTOMATIONS.md`](AUTOMATIONS.md): recurring workflows and the scheduled jobs to recreate.
-5. [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md), [`CODE_REVIEW_LESSONS.md`](CODE_REVIEW_LESSONS.md) and [`skills/`](skills/): how code reaches my repos and how I want it written. [`OPENCODE.md`](OPENCODE.md) covers my free-models multi-agent setup; [`LANDING_DISENO.md`](LANDING_DISENO.md) and [`DATA_VIDEO_GUIDELINES.md`](DATA_VIDEO_GUIDELINES.md) are the landing-design and data-video guides.
+5. [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md), [`PR_CHECKLIST.md`](PR_CHECKLIST.md), [`CODE_REVIEW_LESSONS.md`](CODE_REVIEW_LESSONS.md) and [`skills/`](skills/) (including the university skills `utn-aula`, `utn-aula-to-github-pr` and `tp-creator`, and `engram` for code search): how code reaches my repos and how I want it written. [`OPENCODE.md`](OPENCODE.md) covers my free-models multi-agent setup; [`LANDING_DISENO.md`](LANDING_DISENO.md) and [`DATA_VIDEO_GUIDELINES.md`](DATA_VIDEO_GUIDELINES.md) are the landing-design and data-video guides.
 6. [`INSIGHTS.md`](INSIGHTS.md): lessons learned the hard way.
 
 ## The ten things that matter most
@@ -22,14 +22,15 @@ Start here if you are an AI assistant picking up from my previous one. Everythin
 9. Talk to me in Rioplatense Spanish, short and direct, recommend one option. Short natural texts; long generic text sounds "too AI".
 10. All dates and times in Argentina time.
 
-## Open threads (as of 31 Oct 2026)
-- **Job search**: active, about 300 applications tracked; the 5×/day search and the interview alerts should keep running until I say I got a job.
-- **Data-visualization contest**: entry submitted 14 Oct; result expected the week of 16 Nov 2026.
-- **CoNaIISI 2026 paper**: corrections applied; camera-ready due 2 Nov 2026.
-- **Private client project**: in production; open PRs wait for my OK. Keep posting a test report on each PR.
-- **Reelsmith**: built and merged; pending real GPU timings on the client's PC. Don't make one-off videos; improve the product.
+## Open threads (as of 26 Dec 2026)
+- **Scheduled automations**: all paused since 7 Nov 2026 (see [`AUTOMATIONS.md`](AUTOMATIONS.md)). Recreate them first: the 5×/day job search, the interview alerts, the ambassador check and the daily update of this repo.
+- **Job search**: still active. Several processes are open (take-home exercises, one-way video interviews, recruiter threads); in December I applied manually, outside the paused job. I also apply to student and open-source programs (fellowships, microgrants for my own projects, leadership programs). Ask me for the current list privately; it is not stored here.
+- **Data-visualization contest**: entry submitted 14 Oct; result was due the week of 16 Nov 2026 and is not recorded here. Check my mailbox before recreating the contest job.
+- **CoNaIISI 2026 paper**: corrections applied for the camera-ready (due 2 Nov 2026); confirm the final state with me.
+- **Private client project**: in production; open PRs wait for my OK. Keep posting a test report on each PR. Follow the production deploy safety rules in `INSIGHTS.md` §10.
+- **Reelsmith**: built and merged; applied to an open-source microgrant in Dec 2026. Pending real GPU timings on the client's PC. Don't make one-off videos; improve the product.
 - **ScopeProfit**: active on NestJS/TypeScript with the MCP runtime on xmcp (the FastAPI rewrite was dropped); landing redesign in progress.
 - **Presu**: ChatGPT app in development; plugin not published yet.
 - **Portfolio**: promo video v5 (1080p) done; LinkedIn launch post in draft (portfolio and MCP server presented as two separate things).
 - **YouTube heuristics channel**: next suggested topic Ant Colony Optimization.
-- **Ambassador programs**: daily check for open programs eligible from Argentina.
+- **University**: use the `utn-aula` skill for anything from the aula virtual, `tp-creator` for TPs and `utn-aula-to-github-pr` to publish course files to my repos.

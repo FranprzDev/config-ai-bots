@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-26 — puesta al día desde noviembre
+- `AUTOMATIONS.md`, `HANDOFF.md`, `FLUJOS.md` §7 y `README.md`: todas las tareas programadas están pausadas desde el 7/11/2026; un asistente nuevo tiene que recrearlas, verificar que corran y hacer la primera actualización de este repo como puesta al día completa.
+- `HANDOFF.md`: temas abiertos al 26/12/2026; el orden de lectura suma `PR_CHECKLIST.md` y las skills de la facultad y de búsqueda de código.
+- `INSIGHTS.md`: tres aprendizajes nuevos (§9 las tareas programadas pueden frenarse sin avisar, §10 deploys en producción con Docker Compose sin borrar la base, §11 avisar de las pruebas gratis antes de que cobren).
+- `FLUJOS.md`: fellowships y microgrants en §1 (el monto lo fijo yo), link a `PR_CHECKLIST.md` en §5, nuevos §8 Facultad (UTN) y §9 deploys en producción.
+- `PROYECTOS.md`: estado al 26/12/2026 (búsqueda laboral en diciembre, Reelsmith postulado a un microgrant, fallo del concurso sin registrar).
+- `SYSTEM_PROMPT.md`: la lista de archivos adjuntos incluye `PR_CHECKLIST`.
+
 ## 2026-12-16 — skill engram
 - `skills/engram/`: la herramienta engram se muda acá (wrapper e instalador de [Engram](https://github.com/ManojRakshu/engram), MIT, con adapters de Go y Rust): `install.sh`, `SKILL.md`, `README.md`, `bin/engram` y `patches/0001-go-rust-adapters.patch`. `install.sh` ahora saltea el parche ya aplicado (correrlo dos veces duplicaba `resolveGo` y rompía el CLI) y falla en voz alta si no puede aplicarlo; el `SKILL.md` lista los cuatro archivos que hay que bajar. Fila nueva en `skills/README.md`.
 ## 2026-12-16 — checklist de PRs

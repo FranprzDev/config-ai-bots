@@ -7,7 +7,8 @@
 4. **Postular**: cuentas nuevas con mi email profesional + contraseña generada guardada por el asistente. Si aparece un captcha que el bot no puede resolver, pasarme el link para hacerlo yo.
 5. **Registrar** cada postulación (empresa, rol, link, fecha, estado) en un tracker; revisarlo antes de postular para no duplicar (ver `INSIGHTS.md`).
 6. **Seguimiento**: revisar el mail periódicamente y avisarme solo de lo que avanza; etiquetar los mails de búsqueda laboral para que no ensucien la bandeja.
-7. **Programas de embajadores estudiantiles** de empresas de IA/tech: revisar todos los días y postular a los abiertos para Argentina sin preguntar. Nunca inventar logros; pedirme solo lo que únicamente yo puedo dar (un video propio, referencias).
+7. **Fellowships, microgrants y programas** para estudiantes o proyectos open source propios: misma regla de honestidad que en las postulaciones. El monto que se pide en un grant lo fijo yo; nunca elegir ni subir un monto por tu cuenta.
+8. **Programas de embajadores estudiantiles** de empresas de IA/tech: revisar todos los días y postular a los abiertos para Argentina sin preguntar. Nunca inventar logros; pedirme solo lo que únicamente yo puedo dar (un video propio, referencias).
 
 ## 2. Venta de automatizaciones (cold email)
 1. **Elegir nicho** con poca presencia digital y procesos repetitivos (p. ej. escribanías: turnos, requisitos, estado de trámites).
@@ -50,6 +51,7 @@
 
 ## 5. GitHub
 - **Workflow guide**: [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md) (branches, commits, pull requests, reviews, rebase, checks). Changes go through a branch + PR, never a direct push to `main`.
+- **Antes de abrir o actualizar un PR**: los 16 chequeos de [`PR_CHECKLIST.md`](PR_CHECKLIST.md).
 - **Code conventions**: [`CODE_REVIEW_LESSONS.md`](CODE_REVIEW_LESSONS.md) y `REGLAS.md` §3b (reutilizar antes de crear, enums, implementación mínima).
 - Cuenta: [github.com/franprzdev](https://github.com/franprzdev). Repos públicos para portfolio y proyectos; datos reales nunca en repos públicos (solo ejemplos inventados).
 - Repo nuevo: lo creo yo vacío y el asistente sube el código (commits claros, rama `main`).
@@ -64,4 +66,17 @@
 - Para OpenCode multiagente con modelos gratis, ver `OPENCODE.md`.
 
 ## 7. Automatizaciones recurrentes
+- **Estado (26/12/2026): todas pausadas desde el 7/11/2026**; un asistente nuevo tiene que recrearlas y verificar que corran (ver `INSIGHTS.md` §9).
 - Las tareas programadas en las que me apoyo (búsqueda laboral 5×/día, alertas de entrevistas, embajadores, novedades de concursos, actualización diaria de este repo, Shorts diarios) están descriptas en [`AUTOMATIONS.md`](AUTOMATIONS.md) para recrearlas en cualquier asistente.
+
+## 8. Facultad (UTN)
+- Todo lo del aula virtual y Sysacad pasa por [`skills/utn-aula`](skills/utn-aula/SKILL.md) (setup de un comando de utn-mcp; credenciales solo por variables de entorno del gestor de secretos).
+- TPs: [`skills/tp-creator`](skills/tp-creator/SKILL.md). Un solo PDF en LaTeX, en el orden del enunciado y con el método de la cátedra. Antes de empezar, confirmar si lo quiero resuelto o si lo resuelvo yo con explicaciones. Las entregas en el aula las hago yo.
+- Publicar un TP o un archivo del aula en un repo: [`skills/utn-aula-to-github-pr`](skills/utn-aula-to-github-pr/SKILL.md) (descarga byte-idéntica, sha256 en la descripción del PR). Si la materia no tiene repo, preguntarme; nunca crear uno sin mi OK.
+
+## 9. Deploys en producción (Docker Compose en un VPS)
+- El deploy de `main` corre por CI y aplica las migraciones solo; no correrlas a mano.
+- Para aplicar un cambio de `.env`: `docker compose up -d <servicio>` con el nombre del **servicio** del `docker-compose.yml` (no el del contenedor).
+- Nunca `docker compose down -v`, `prisma migrate reset` ni scripts de reset/seed: borran la base. Detalle en `INSIGHTS.md` §10.
+- Pasarme los pasos exactos (variable, archivo, comando) y esperar que confirme que funciona.
+

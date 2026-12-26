@@ -1,4 +1,4 @@
-# Proyectos actuales (actualizado al 31/10/2026)
+# Proyectos actuales (actualizado al 26/12/2026)
 
 Descriptos a nivel público; los detalles privados (clientes, leads, montos, procesos de selección) no van acá.
 
@@ -18,12 +18,16 @@ Descriptos a nivel público; los detalles privados (clientes, leads, montos, pro
 - Estado: la campaña de validación corrió del 13 al 16 de octubre de 2026; sin siguiente fase definida.
 
 ## 3. Búsqueda laboral
-- Activa. Roles de AI Engineer, AI Product Engineer, Forward Deployed Engineer, Full-Stack y Backend (remoto desde Argentina; startups de IA, fintech, SaaS; también roles IT en Tucumán y oportunidades en el exterior con sponsorship).
-- Unas 300 postulaciones registradas en el tracker al 31/10/2026, con CV a medida por aviso. Ver `PERFIL.md`, `FLUJOS.md` §1, `INSIGHTS.md` §2 y [`skills/tailored-cv-apply`](skills/tailored-cv-apply/SKILL.md).
+- Activa. Roles de AI Engineer, AI Product Engineer, Forward Deployed Engineer, Full-Stack, Backend y Frontend (remoto desde Argentina, horario de EE. UU. y Europa; startups de IA, fintech, SaaS; también roles IT en Tucumán y oportunidades en Europa con sponsorship, sobre todo después de diciembre 2027).
+- CVs base: [franprz.vercel.app/cv](https://franprz.vercel.app/cv) (Applied AI, FDE, Backend, Frontend, Fullstack; EN y ES), más un CV de una página a medida por aviso. Ver `PERFIL.md`, `FLUJOS.md` §1, `INSIGHTS.md` §2, [`skills/tailored-cv-apply`](skills/tailored-cv-apply/SKILL.md) y [`skills/direct-applications-from-posts`](skills/direct-applications-from-posts/SKILL.md).
+- Sprint intensivo FDE + IA: 25–31 de diciembre de 2026.
 
 ## 4. Automatizaciones freelance
 - Sistemas de automatización para pymes y estudios profesionales con n8n, agentes de IA, Supabase/Postgres e integraciones con Google Workspace y WhatsApp.
-- **Caso real en producción**: sistema de vencimientos impositivos para un estudio contable de Buenos Aires (repo privado del cliente): calendario de vencimientos, flujo de aprobaciones con devoluciones y bloqueo de entidades, historial de cambios, PDFs mensuales, borradores en Gmail vía OAuth (scopes mínimos documentados), deploy con Docker Compose en un VPS. Lo desarrollo junto a un socio. En ese repo **ningún PR se mergea sin mi OK explícito** (dejo un reporte de pruebas en el PR y espero).
+- **Caso real en producción**: sistema de vencimientos impositivos para un estudio contable (repo privado del cliente; nov. 2025–ago. 2026, soporte en curso): Next.js, Node.js, PostgreSQL, APIs de Google Workspace y Docker. Calendario de vencimientos, flujo de aprobaciones con devoluciones y bloqueo de entidades, historial de cambios, PDFs mensuales, borradores en Gmail vía OAuth (scopes mínimos documentados), deploy con Docker Compose en un VPS. Lo desarrollo junto a un socio. En ese repo **ningún PR se mergea sin mi OK explícito** (dejo un reporte de pruebas en el PR y espero). Nunca nombrar al cliente.
+- **Nota de arquitectura** (plataforma de vencimientos): la vista de vencimientos lee los responsables del cliente **en vivo** desde la asignación actual de responsables (igual que Clientes), no desde el snapshot guardado en el vencimiento.
+- **RepuestoShop** (e-commerce de autopartes, Argentina, dic. 2025–oct. 2026): asistente multi-agente en producción con LangGraph y CRM interno; más de 50 leads por día.
+- **Producto para un restaurante**: frontend Next.js y backend TypeScript.
 - Propuestas freelance (oct. 2026): agente de voz con IA para atención telefónica, agente de prospección B2B con IA, y una web freelance. Términos en `REGLAS.md` §2b.
 
 ## 5. Proofy (hackathon web3)
@@ -62,8 +66,55 @@ Descriptos a nivel público; los detalles privados (clientes, leads, montos, pro
 ## 12. UTN-MCP
 - Servidor MCP **no oficial** de la UTN: el agente busca y lee material del aula virtual y, con confirmación, publica en foros o entrega tareas. Local (stdio) o HTTP con OAuth. Repo: [FranprzDev/utn-mcp](https://github.com/FranprzDev/utn-mcp).
 
-## 13. GeoTucumán
-- MCP de descubrimiento y consulta de geodatos públicos (servicios WFS oficiales + API Georef), empezando por Tucumán; consulta en vivo y cita la fuente. Hecho con xmcp. Repo: [FranprzDev/geotucuman](https://github.com/FranprzDev/geotucuman).
+## 13. GeoArg
+- MCP de geodatos públicos de Argentina: descubre capas WFS, WMS y ArcGIS REST, consulta datos y geocodifica. HTTP público y stdio local, solo lectura. Antes se llamaba GeoTucumán. Repo: [FranprzDev/geoarg](https://github.com/FranprzDev/geoarg).
 
-## 14. Contribuciones open source
-- PR de performance en Cap (grabador de pantalla open source, Rust): render directo de la máscara de pixelado en el editor GPUI. Pendiente de que el maintainer apruebe los workflows de CI del fork. GitHub Sponsors activo en mi perfil. (No va en el CV.)
+## 14. talent-mcp
+- Búsqueda de personas sobre fuentes abiertas: un perfil en lenguaje natural → personas con cargo, organización, país y el registro público que respalda cada una. Servidor MCP, sin keys. Repo: [FranprzDev/talent-mcp](https://github.com/FranprzDev/talent-mcp).
+- Postulaciones a grants OSS (25/12/2026): Claude for Open Source, Codex for Open Source, Exa for Open Source.
+
+## 15. ohp-programming-lab
+- Experimento y paper de *Output Head Patching*: readout de ridge reconstruido y un demostrador de parche de dos filas en la cabeza de salida. Repo: [FranprzDev/ohp-programming-lab](https://github.com/FranprzDev/ohp-programming-lab).
+
+## 16. Benchmark de extracción de ventanas de fechas en español
+- Benchmark de LLMs para extraer ventanas de fechas desde texto en español.
+
+## 17. Árbol genealógico
+- Repo público: [FranprzDev/arbol-genealogico](https://github.com/FranprzDev/arbol-genealogico). PR #1 mergeado a `main`: `datos.json` + visor offline `arbol.html`, sembrado solo con el nodo raíz, a la espera de datos familiares. Todavía no está desplegado online.
+- Regla de evidencia: nunca inventar parientes, fechas ni vínculos. Cada hecho tiene que estar respaldado por una fuente verificada o por un dato explícito de la familia. En este repo público no van nombres, fechas ni datos de familiares.
+
+## 18. Contribuciones open source
+118 PRs mergeados en repos de terceros en los últimos 12 meses (al 25/12/2026). No va en el CV. GitHub Sponsors activo en mi perfil.
+
+| Repo | PRs mergeados |
+|---|---|
+| `Fundacion-Lideres-de-Ansenuza/FLA-Web` | 68 |
+| `agentrail-co/software-factory` | 13 |
+| `statelyai/xstate` | 7 |
+| `nialvape/utn-mcp` | 7 |
+| `Wox-launcher/Wox` | 5 |
+| `shakenfist/shakenfist` | 4 |
+| `Marshal-GG/seeitfail` | 3 |
+| `langchain-ai/docs` | 2 |
+| `nlohmann/json` | 2 |
+| `CapSoftware/Cap` | 2 |
+| `disgoorg/disgo` | 1 |
+| `shakenfist/client-python-k3s` | 1 |
+| `c-ares/c-ares` | 1 |
+| `json-c/json-c` | 1 |
+| `google/nsjail` | 1 |
+
+### Google Open Source Security Patch Rewards
+Programa: [bughunters.google.com/open-source-security/patch-rewards](https://bughunters.google.com/open-source-security/patch-rewards). Elegibilidad: 1 mes después del merge.
+
+| PR | Merge | Elegible desde |
+|---|---|---|
+| [c-ares/c-ares#1413](https://github.com/c-ares/c-ares/pull/1413) | 2026-11-29 | 2026-12-29 |
+| [google/nsjail#388](https://github.com/google/nsjail/pull/388) | 2026-12-04 | 2027-01-04 |
+| [json-c/json-c#1004](https://github.com/json-c/json-c/pull/1004) | 2026-12-12 | 2027-01-12 |
+| [nlohmann/json#6261](https://github.com/nlohmann/json/pull/6261) | 2026-12-19 | 2027-01-19 |
+| [nlohmann/json#6264](https://github.com/nlohmann/json/pull/6264) | 2026-12-23 | 2027-01-23 |
+
+### Fork PRs listos para upstream
+- [FranprzDev/Cap#1](https://github.com/FranprzDev/Cap/pull/1): corrige `CapSoftware/Cap#4882` (descartar tareas prefetched canceladas antes de renderizar). Listo para abrir upstream.
+- [FranprzDev/c-ares#1](https://github.com/FranprzDev/c-ares/pull/1): hardening de frames DNS-over-TCP de longitud cero, devolviendo `ARES_EBADRESP`. Listo para abrir upstream.

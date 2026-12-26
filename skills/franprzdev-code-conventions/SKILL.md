@@ -15,6 +15,7 @@ Distilled from fixes his reviews required on his TypeScript/Node/LangGraph/Next.
 
 ## Reuse first
 - Before adding a helper, validator, component, query or type, search the repo (and sibling open PRs) for an existing one and reuse or extend it. Never duplicate logic.
+- Do not create an extra file for a single function that is not used anywhere else; keep it inline where it is used.
 - Domain validation lives in the backend service layer so every path (direct edits, approvals, approver edits) shares it.
 
 ## Code style

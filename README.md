@@ -14,7 +14,7 @@ Mi forma de trabajar con asistentes de IA, solo en Markdown, para llevarla a cua
 | [`REGLAS.md`](REGLAS.md) | Reglas de trabajo fijas: qué hacer sin preguntar y qué confirmar antes. |
 | [`FLUJOS.md`](FLUJOS.md) | Flujos recurrentes: postulaciones, venta de automatizaciones, videos de datos, webs, GitHub. |
 | [`PROYECTOS.md`](PROYECTOS.md) | Proyectos actuales con estado y stack, descriptos de forma genérica. |
-| [`AUTOMATIONS.md`](AUTOMATIONS.md) | Scheduled jobs to recreate in any assistant: job search 5×/day, interview alerts, ambassador programs, contest news, daily repo update, YouTube Shorts. |
+| [`AUTOMATIONS.md`](AUTOMATIONS.md) | Active routines as of 26 Dec 2026: remote job hunt Mon/Wed/Fri, fully funded 2027 international programs every 3 days, Instinct ban follow-up via Gmail. |
 | [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md) | Git & GitHub workflow: everything through pull requests, branch naming, commit convention, PR content and review comments, Git Flow, rebase, checks, safety. |
 | [`CODE_REVIEW_LESSONS.md`](CODE_REVIEW_LESSONS.md) | Code conventions distilled from my own PR reviews: enums for finite domains, no `any`, async/await, one concern per PR, clean merge status. |
 | [`PR_CHECKLIST.md`](PR_CHECKLIST.md) | The 16 checks before opening or updating a pull request: base branch, duplicates, AI policy, failing test, small diff, mergeable, privacy. |

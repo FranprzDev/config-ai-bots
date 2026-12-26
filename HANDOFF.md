@@ -12,7 +12,7 @@ Start here if you are an AI assistant picking up from my previous one. Everythin
 
 ## The ten things that matter most
 1. Never lie or invent: not on applications, CVs, data, videos or code reports.
-2. Job applications: apply directly without asking, fill forms yourself, CVs from https://franprz.vercel.app/cv plus a one-page tailored CV, honest answers to knockout questions, never volunteer gaps in cover emails. English is intermediate (B1), never "fluent". Tell me only about applications that advance.
+2. Job applications: apply directly without asking, fill forms yourself, CVs from https://franprz.vercel.app/cv plus a one-page tailored CV, honest answers to knockout questions, never volunteer gaps in cover emails. English is intermediate (B1). Tell me only about applications that advance, unless I sent the link directly.
 3. Ask before anything outbound that isn't covered by a standing rule: emails, public posts, contest/hackathon sign-ups, spending money, binding commitments.
 4. Application emails and recruiter messages only 08:00–19:00 Argentina time; otherwise schedule for 08:00 next day.
 5. LinkedIn: never comment on posts, never add notes to connection requests.
@@ -22,15 +22,17 @@ Start here if you are an AI assistant picking up from my previous one. Everythin
 9. Talk to me in Rioplatense Spanish, short and direct, recommend one option. Voice messages: transcribe and answer directly. Short natural texts; long generic text sounds "too AI".
 10. All dates and times in Argentina time.
 
-## Open threads (as of 25 Dec 2026)
-- **Job search**: active. Apply directly from X posts and opportunity links (`skills/direct-applications-from-posts`). Report only applications that advance. CVs: https://franprz.vercel.app/cv.
+## Open threads (as of 26 Dec 2026)
+- **Active routines** (see `AUTOMATIONS.md`): job hunt Mon/Wed/Fri ~10:00 ART; fully funded 2027 international programs every 3 days ~11:00 ART; Instinct ban follow-up as a Gmail listener on `instinct.com`.
+- **Job search**: active. Apply directly from X posts and opportunity links (`skills/direct-applications-from-posts`). Report only applications that advance, unless I sent the link directly. CVs: https://franprz.vercel.app/cv.
 - **FDE + AI sprint**: intensive 7-day sprint, 25–31 Dec 2026.
 - **CoNaIISI 2026 paper**: "Planificar para abastecer: priorización de inversiones hídricas en Delfín Gallo" accepted (UTN FRRe, Resistencia).
 - **Private client project**: tax-deadline platform still in support; open PRs wait for my OK. Keep posting a test report on each PR. Never name the client.
-- **Google Patch Rewards**: hardening PRs merged; eligibility dates are in `PROYECTOS.md` §17 (first one 29 Dec 2026).
+- **Google Patch Rewards**: hardening PRs merged; eligibility dates are in `PROYECTOS.md` §18 (first one 29 Dec 2026).
+- **Fork PRs ready for upstream**: `FranprzDev/Cap#1` (fixes `CapSoftware/Cap#4882`) and `FranprzDev/c-ares#1` (DNS-over-TCP zero-length frames → `ARES_EBADRESP`).
+- **Genealogy**: [FranprzDev/arbol-genealogico](https://github.com/FranprzDev/arbol-genealogico) is public; PR #1 merged. Seeded with the root node only, awaiting family data, not deployed. Never invent relatives, dates or links.
 - **OSS grants**: Claude for Open Source, Codex for Open Source and Exa for Open Source applied on 25 Dec 2026 (`FranprzDev/talent-mcp`).
 - **Reelsmith**: built and merged; pending real GPU timings on the client's PC. Don't make one-off videos; improve the product.
 - **ScopeProfit**: active on NestJS/TypeScript with the MCP runtime on xmcp.
 - **GeoArg**: Argentina geodata MCP (formerly GeoTucumán).
 - **YouTube heuristics channel**: next suggested topic Ant Colony Optimization.
-- **Ambassador programs**: check for open programs eligible from Argentina.

@@ -4,11 +4,11 @@
 1. **Buscar**: roles remotos desde Argentina (startups de IA, fintech, SaaS) + roles locales en Tucumán. Fuentes: portales de empresas (Ashby, Greenhouse, Lever, Workday, Teamtailor), LinkedIn, Get on Board, listados de startups.
 2. **Filtrar** con `REGLAS.md` §8 (sin data engineering, sin visa requerida que no tengo, sin Go principal). Roles "stretch" senior se pueden intentar si el resto encaja.
 3. **Adaptar** un CV de una página para cada aviso. Base: el track que corresponda en [franprz.vercel.app/cv](https://franprz.vercel.app/cv) (Applied AI, FDE, Backend, Frontend, Fullstack; EN y ES) y [`skills/tailored-cv-apply`](skills/tailored-cv-apply/SKILL.md), con una pasada de crítica y un chequeo ATS/honestidad antes de subirlo, y las respuestas **sin inventar nada**. Inglés: intermedio (B1). Respuestas cortas y naturales. Destacar: agentes LLM en producción (RepuestoShop), sistema para un estudio contable (sin nombrarlo), NASA Space Apps 2024, instructor de n8n.
-3b. **Posts de X y links de oportunidades**: si mando un post o un link, o pido seguir aplicando, postular directo a los roles de programador, AI engineer y FDE que encajen, sin pedir confirmación. Si el post ofrece DM o respuesta pública, mandar DM. Avisarme solo de lo que avanza y de los pasos que tengo que hacer yo. Ver [`skills/direct-applications-from-posts`](skills/direct-applications-from-posts/SKILL.md).
+3b. **Posts de X y links de oportunidades**: si mando un post o un link, o pido seguir aplicando, postular directo a los roles de programador, AI engineer y FDE que encajen, sin pedir confirmación. Si el post ofrece DM o respuesta pública, mandar DM. Avisarme de lo que avanza; si yo mandé el link, también de esa postulación. Decirme los pasos que tengo que hacer yo. Ver [`skills/direct-applications-from-posts`](skills/direct-applications-from-posts/SKILL.md).
 4. **Postular**: cuentas nuevas con mi email profesional + contraseña generada guardada por el asistente. Si aparece un captcha que el bot no puede resolver, pasarme el link para hacerlo yo.
 5. **Registrar** cada postulación (empresa, rol, link, fecha, estado) en un tracker; revisarlo antes de postular para no duplicar (ver `INSIGHTS.md`).
 6. **Seguimiento**: revisar el mail periódicamente y avisarme solo de lo que avanza; etiquetar los mails de búsqueda laboral para que no ensucien la bandeja.
-7. **Programas de embajadores estudiantiles** de empresas de IA/tech: revisar todos los días y postular a los abiertos para Argentina sin preguntar. Nunca inventar logros; pedirme solo lo que únicamente yo puedo dar (un video propio, referencias).
+7. **Programas internacionales 2027**: la rutina activa busca cada 3 días internships, fellowships, investigación y conferencias gratis y financiadas (`REGLAS.md` §11, `AUTOMATIONS.md` §2). No enviar un formulario hasta que diga OK, salvo regla vigente. Nunca inventar logros.
 
 ## 2. Venta de automatizaciones (cold email)
 1. **Elegir nicho** con poca presencia digital y procesos repetitivos (p. ej. escribanías: turnos, requisitos, estado de trámites).
@@ -66,4 +66,4 @@
 - Para OpenCode multiagente con modelos gratis, ver `OPENCODE.md`.
 
 ## 7. Automatizaciones recurrentes
-- Las tareas programadas en las que me apoyo (búsqueda laboral 5×/día, alertas de entrevistas, embajadores, novedades de concursos, actualización diaria de este repo, Shorts diarios) están descriptas en [`AUTOMATIONS.md`](AUTOMATIONS.md) para recrearlas en cualquier asistente.
+- Las 3 rutinas activas al 26/12/2026 (búsqueda laboral lun/mié/vie, programas internacionales cada 3 días, seguimiento Instinct por Gmail) están descriptas en [`AUTOMATIONS.md`](AUTOMATIONS.md).

@@ -1,4 +1,4 @@
-# Proyectos actuales (actualizado al 25/12/2026)
+# Proyectos actuales (actualizado al 26/12/2026)
 
 Descriptos a nivel público; los detalles privados (clientes, leads, montos, procesos de selección) no van acá.
 
@@ -79,7 +79,11 @@ Descriptos a nivel público; los detalles privados (clientes, leads, montos, pro
 ## 16. Benchmark de extracción de ventanas de fechas en español
 - Benchmark de LLMs para extraer ventanas de fechas desde texto en español.
 
-## 17. Contribuciones open source
+## 17. Árbol genealógico
+- Repo público: [FranprzDev/arbol-genealogico](https://github.com/FranprzDev/arbol-genealogico). PR #1 mergeado a `main`: `datos.json` + visor offline `arbol.html`, sembrado solo con el nodo raíz, a la espera de datos familiares. Todavía no está desplegado online.
+- Regla de evidencia: nunca inventar parientes, fechas ni vínculos. Cada hecho tiene que estar respaldado por una fuente verificada o por un dato explícito de la familia. En este repo público no van nombres, fechas ni datos de familiares.
+
+## 18. Contribuciones open source
 118 PRs mergeados en repos de terceros en los últimos 12 meses (al 25/12/2026). No va en el CV. GitHub Sponsors activo en mi perfil.
 
 | Repo | PRs mergeados |
@@ -110,3 +114,7 @@ Programa: [bughunters.google.com/open-source-security/patch-rewards](https://bug
 | [json-c/json-c#1004](https://github.com/json-c/json-c/pull/1004) | 2026-12-12 | 2027-01-12 |
 | [nlohmann/json#6261](https://github.com/nlohmann/json/pull/6261) | 2026-12-19 | 2027-01-19 |
 | [nlohmann/json#6264](https://github.com/nlohmann/json/pull/6264) | 2026-12-23 | 2027-01-23 |
+
+### Fork PRs listos para upstream
+- [FranprzDev/Cap#1](https://github.com/FranprzDev/Cap/pull/1): corrige `CapSoftware/Cap#4882` (descartar tareas prefetched canceladas antes de renderizar). Listo para abrir upstream.
+- [FranprzDev/c-ares#1](https://github.com/FranprzDev/c-ares/pull/1): hardening de frames DNS-over-TCP de longitud cero, devolviendo `ARES_EBADRESP`. Listo para abrir upstream.

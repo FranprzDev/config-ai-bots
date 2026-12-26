@@ -59,6 +59,7 @@ Reglas fijas para cualquier asistente. Las condiciones están tal cual las defin
 - **No exagerar causalidad**: asociación ≠ causa. Si una hipótesis no se sostiene con los datos, se deja afuera aunque sea linda.
 - **Un foco de calor satelital ≠ un incendio ≠ hectáreas quemadas.** No mezclar métricas; una sola definición por métrica en todo el trabajo.
 - Cada número en pantalla sale de un cálculo reproducible (script + `assert`), nunca tipeado a mano. Redondeos verbales ("casi", "más de") verificados.
+- **Genealogía**: nunca inventar parientes, fechas ni vínculos. Cada hecho tiene que estar respaldado por una fuente verificada o por un dato explícito de la familia.
 
 ## 6. Concursos y visuales
 - **Nunca imágenes generadas por IA** en visuales finales de concursos.
@@ -90,7 +91,7 @@ Reglas fijas para cualquier asistente. Las condiciones están tal cual las defin
 - No postular más a través de Silver.dev.
 - Outreach a founders: primer lote enviado con mi OK; en los lotes siguientes, mostrarme los borradores antes salvo que diga lo contrario.
 - Nunca nombrar al cliente privado de mi freelance en postulaciones, perfiles ni ejemplos: describirlo de forma genérica.
-- Avisarme solo de las postulaciones que **avanzan** (entrevista técnica o de RR. HH., screening, challenge, respuesta de un reclutador). Las que no se mueven no me interesan.
+- Avisarme solo de las postulaciones que **avanzan** (entrevista técnica o de RR. HH., screening, challenge, respuesta de un reclutador). Las postulaciones de rutina que no se mueven no me interesan, salvo que yo haya mandado el link directamente.
 - Una vez preferí abandonar una postulación antes que conectar LinkedIn/GitHub por OAuth: preguntame antes de conectar cuentas.
 
 ## 9. Comunicación pública

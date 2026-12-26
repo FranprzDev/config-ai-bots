@@ -24,6 +24,7 @@ It does **not** cover contests, hackathons, ambassador programs that need someth
 7. If a step needs him (captcha, his own video, a password only he knows, a live interview), mark it Blocked and tell him exactly what he still has to do.
 
 ## What to report
-- Report **only** applications that advance: interview, screening, challenge, recruiter reply.
-- Do **not** report submitted applications that have not moved.
+- Report applications that advance: interview, screening, challenge, recruiter reply.
+- If he sent the link directly, also report that submission.
+- Do **not** report routine submissions that have not moved.
 - Always report the steps he still has to do himself.

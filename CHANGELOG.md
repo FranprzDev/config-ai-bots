@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26 — rutinas activas, genealogía y PRs de fork
+- `AUTOMATIONS.md`: quedan las 3 rutinas activas (búsqueda laboral lun/mié/vie ~10:00 ART, programas internacionales financiados 2027 cada 3 días ~11:00 ART, seguimiento Instinct por listener de Gmail). Se sacan las cadencias viejas.
+- `PROYECTOS.md` y `HANDOFF.md`: repo público de genealogía, regla de evidencia, y PRs de fork listos para upstream (`Cap#1`, `c-ares#1`). Fechas al 26/12/2026.
+- `REGLAS.md`, `SYSTEM_PROMPT.md`, `FLUJOS.md` y `skills/direct-applications-from-posts`: aviso de postulaciones que avanzan, salvo link mandado directamente; evidencia genealógica. Merge del repo privado del cliente y nunca push a `main` ya estaban cubiertos.
+
 ## 2026-12-25 — sync de perfil, reglas y proyectos
 - `PERFIL.md`: AI Product / Software Engineer, inglés B1 (ya no "fluido"), links públicos (X, Dev.to, CVs, Discord), stack actual, RepuestoShop, paper aceptado en CoNaIISI 2026, 118 PRs mergeados, aviso de 1 semana, reubicación a Europa. Pretensión salarial sigue en privado.
 - `REGLAS.md` y `SYSTEM_PROMPT.md`: B1, aviso de 1 semana, NDAs, DM en X, postulaciones desde posts, cloud agent, audios, programas internacionales, uso del bot. El cliente del estudio contable sigue sin nombre.

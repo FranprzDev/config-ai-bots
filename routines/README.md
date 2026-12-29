@@ -12,6 +12,12 @@ Los prompts completos de mis rutinas programadas, listos para pegar en la funci�
 | Avisar entrevistas de laburo | `0 8-22/3 * * *` | `America/Argentina/Tucuman` | Gmail | [`avisar-entrevistas.md`](avisar-entrevistas.md) |
 | Programas de embajador estudiantil de IA | `0 10 * * *` | `America/Argentina/Tucuman` | Web, navegador, archivos | [`embajador-estudiantil.md`](embajador-estudiantil.md) |
 | Actualizar repo config-ai-bots (diario) | `0 22 * * *` | `America/Argentina/Tucuman` | GitHub, memoria del asistente | [`actualizar-config-ai-bots.md`](actualizar-config-ai-bots.md) |
+| Enviar mails de postulación aprobados en cola | `0 8-19 * * *` | `America/Argentina/Tucuman` | Gmail, archivos | [`enviar-mails-en-cola.md`](enviar-mails-en-cola.md) |
+| Brief matutino | `0 8 * * *` | `America/Argentina/Tucuman` | Gmail, Calendar, GitHub, archivos | [`brief-matutino.md`](brief-matutino.md) |
+| Mis Pull Requests: estado de mis PRs abiertos | `0 * * * *` | `America/Argentina/Tucuman` | GitHub | [`mis-pull-requests.md`](mis-pull-requests.md) |
+| Mis Postulaciones: solo las que avanzaron | `0 */4 * * *` | `America/Argentina/Tucuman` | Gmail, archivos | [`mis-postulaciones.md`](mis-postulaciones.md) |
+| En Stand By: lo que espera una decisión mía | `0 0 * * *` | `America/Argentina/Tucuman` | Gmail, memoria del asistente, archivos | [`en-stand-by.md`](en-stand-by.md) |
+| Canal de YouTube: 5 Shorts de heurísticas por día (cuando esté activo) | `0 9 * * *` | `America/Argentina/Tucuman` | Shell (fframes), navegador, archivos | [`youtube-shorts-heuristicas.md`](youtube-shorts-heuristicas.md) |
 | Plantilla: reclamar recompensa por un PR open source (una sola vez) | fecha puntual | `America/Argentina/Tucuman` | GitHub, navegador, archivos | [`reclamo-recompensa-open-source.md`](reclamo-recompensa-open-source.md) |
 
 ## Cómo importarlas
@@ -26,6 +32,8 @@ Los prompts completos de mis rutinas programadas, listos para pegar en la funci�
 3. Copiá el bloque **Prompt** del archivo y reemplazá cada `{{PLACEHOLDER}}` por tu valor real (en privado, dentro del asistente).
 4. Conectá las herramientas que pide la rutina (correo, GitHub, navegador). Sin navegador, las rutinas que postulan solo pueden buscar y avisar.
 5. Verificá que la primera corrida ocurra de verdad (ver `INSIGHTS.md` §9: una tarea pausada o fallando no avisa).
+
+Las rutinas de seguimiento (Mis Pull Requests, Mis Postulaciones, En Stand By) eran paneles que se refrescaban solos; acá mandan un resumen en markdown y solo cuando cambió algo. Guardan su estado en `{{STATE_DIR}}` para comparar con la corrida anterior, y el brief matutino lo reutiliza.
 
 Reglas comunes que ya están dentro de cada prompt: avisar solo cuando hay novedades, en español rioplatense y corto; nunca inventar nada; no responder mails por mi cuenta salvo lo que la rutina dice; mails de postulación solo de 08:00 a 19:00; en LinkedIn nunca comentar ni mandar notas.
 
@@ -54,3 +62,8 @@ Reglas comunes que ya están dentro de cada prompt: avisar solo cuando hay noved
 | `{{REWARD_PROGRAM_NAME}}`, `{{REWARD_PROGRAM_URL}}`, `{{PROGRAM_LOGIN}}`, `{{MAX_CLAIMS_PER_MONTH}}` | Programa de recompensas, URL del formulario, cuenta y límite de envíos por mes. |
 | `{{PR_URL}}`, `{{MERGE_SHA}}`, `{{CLAIMS_TRACKER_PATH}}` | PR a reclamar, su merge commit y el tracker de reclamos. |
 | `{{DAY}}`, `{{MONTH}}` | Fecha de la corrida única. |
+| `{{TIMEZONE}}` | Zona horaria (ej. `America/Argentina/Tucuman`). |
+| `{{STATE_DIR}}` | Carpeta donde las rutinas de seguimiento guardan su estado entre corridas. |
+| `{{NO_AUTO_MERGE_REPOS}}` | Repos donde nunca se mergea sin mi OK explícito. |
+| `{{YOUTUBE_CHANNEL}}`, `{{YOUTUBE_LOGIN}}` | Canal de YouTube y cuenta con la que se entra a Studio. |
+| `{{VIDEO_PIPELINE_DIR}}`, `{{VIDEO_BATCHES_DIR}}`, `{{CHANNEL_NOTES}}` | Pipeline de videos, carpeta de lotes y notas del canal (temas, métricas, próximo tema). |

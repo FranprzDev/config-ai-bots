@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-29 — más rutinas importables
+- `routines/`: seis rutinas nuevas con cron, zona horaria, herramientas y prompt completo con `{{PLACEHOLDERS}}`: envío de mails aprobados en cola (cada hora de 08:00 a 19:00, revisando Enviados para no duplicar), brief matutino (08:00), seguimiento de mis PRs abiertos (cada hora), postulaciones que avanzaron (cada 4 h), lista "En Stand By" de lo que espera una decisión mía (00:00) y Shorts diarios de heurísticas para YouTube (09:00, cuando esté activo). Las tres de seguimiento eran paneles; ahora mandan un resumen en markdown solo cuando cambia algo.
+- `routines/README.md`: filas nuevas en el índice y placeholders nuevos (`{{TIMEZONE}}`, `{{STATE_DIR}}`, `{{NO_AUTO_MERGE_REPOS}}`, YouTube).
+- `AUTOMATIONS.md`: links a las rutinas nuevas.
+
 ## 2026-12-29 — rutinas importables
 - Nueva carpeta `routines/`: un archivo por rutina programada (búsqueda de laburo 5×/día, avisar entrevistas, embajadores estudiantiles, actualización diaria de este repo y una plantilla única para reclamar recompensas por PRs open source), cada uno con cron, zona horaria, qué hace, herramientas y el prompt completo listo para pegar, sin datos privados (`{{PLACEHOLDERS}}`).
 - `routines/README.md`: índice, cómo importarlas en Claude, ChatGPT, Grok, Cursor u OpenCode, y lista de placeholders.

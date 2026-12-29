@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-29 — rutinas importables
+- Nueva carpeta `routines/`: un archivo por rutina programada (búsqueda de laburo 5×/día, avisar entrevistas, embajadores estudiantiles, actualización diaria de este repo y una plantilla única para reclamar recompensas por PRs open source), cada uno con cron, zona horaria, qué hace, herramientas y el prompt completo listo para pegar, sin datos privados (`{{PLACEHOLDERS}}`).
+- `routines/README.md`: índice, cómo importarlas en Claude, ChatGPT, Grok, Cursor u OpenCode, y lista de placeholders.
+- `README.md`, `AUTOMATIONS.md` y `HANDOFF.md`: links a `routines/`.
+
 ## 2026-12-26 — puesta al día desde noviembre
 - `AUTOMATIONS.md`, `HANDOFF.md`, `FLUJOS.md` §7 y `README.md`: todas las tareas programadas están pausadas desde el 7/11/2026; un asistente nuevo tiene que recrearlas, verificar que corran y hacer la primera actualización de este repo como puesta al día completa.
 - `HANDOFF.md`: temas abiertos al 26/12/2026; el orden de lectura suma `PR_CHECKLIST.md` y las skills de la facultad y de búsqueda de código.

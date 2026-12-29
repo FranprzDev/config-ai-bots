@@ -15,6 +15,7 @@ Mi forma de trabajar con asistentes de IA, solo en Markdown, para llevarla a cua
 | [`FLUJOS.md`](FLUJOS.md) | Flujos recurrentes: postulaciones, venta de automatizaciones, videos de datos, webs, GitHub. |
 | [`PROYECTOS.md`](PROYECTOS.md) | Proyectos actuales con estado y stack, descriptos de forma genérica. |
 | [`AUTOMATIONS.md`](AUTOMATIONS.md) | Scheduled jobs to recreate in any assistant: job search 5×/day, interview alerts, ambassador programs, contest news, daily repo update, YouTube Shorts. All paused since 7 Nov 2026: recreate them. |
+| [`routines/`](routines/README.md) | Prompts completos de mis rutinas programadas, listos para pegar en las tareas programadas de cualquier asistente, con `{{PLACEHOLDERS}}` para los datos privados. |
 | [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md) | Git & GitHub workflow: everything through pull requests, branch naming, commit convention, PR content and review comments, Git Flow, rebase, checks, safety. |
 | [`CODE_REVIEW_LESSONS.md`](CODE_REVIEW_LESSONS.md) | Code conventions distilled from my own PR reviews: enums for finite domains, no `any`, async/await, one concern per PR, clean merge status. |
 | [`PR_CHECKLIST.md`](PR_CHECKLIST.md) | The 16 checks before opening or updating a pull request: base branch, duplicates, AI policy, failing test, small diff, mergeable, privacy. |
@@ -33,7 +34,7 @@ Mi forma de trabajar con asistentes de IA, solo en Markdown, para llevarla a cua
    - **Grok**: Settings → Customize → Custom instructions.
    - **Gemini**: un *Gem* → Instructions.
    - **Cursor / IDEs**: como regla del proyecto (`.cursor/rules/*.mdc`, `AGENTS.md` o `CLAUDE.md`).
-2. **Adjuntá el resto como conocimiento** (*knowledge* / *project files*): `HANDOFF.md`, `PERFIL.md`, `REGLAS.md`, `FLUJOS.md`, `PROYECTOS.md`, `AUTOMATIONS.md`. En agentes que soportan skills (Claude Code, OpenCode, Codex), copiá las carpetas de `skills/`.
+2. **Adjuntá el resto como conocimiento** (*knowledge* / *project files*): `HANDOFF.md`, `PERFIL.md`, `REGLAS.md`, `FLUJOS.md`, `PROYECTOS.md`, `AUTOMATIONS.md`. Para recrear las tareas programadas, usá los prompts de [`routines/`](routines/README.md). En agentes que soportan skills (Claude Code, OpenCode, Codex), copiá las carpetas de `skills/`.
 3. Si el bot no permite archivos, pegá `REGLAS.md` al inicio de la conversación cuando la tarea lo requiera.
 4. Cuando algo cambie (nuevo proyecto, nueva regla), actualizá el archivo y anotá el cambio en `CHANGELOG.md`.
 
